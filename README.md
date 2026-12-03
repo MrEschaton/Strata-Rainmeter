@@ -1,0 +1,2 @@
+# Strata-Rainmeter
+Rainmeter skin
